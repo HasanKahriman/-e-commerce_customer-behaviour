@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1
+Logistic Regression,0.971,0.957,1.0,0.978
+KNN,0.986,0.978,1.0,0.989
+Naive Bayes,0.971,0.957,1.0,0.978
+SVM,0.971,0.957,1.0,0.978
+Decision Tree,0.986,0.978,1.0,0.989
+Random Forest,0.986,0.978,1.0,0.989
+AdaBoost,0.971,0.957,1.0,0.978
