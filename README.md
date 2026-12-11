@@ -59,3 +59,7 @@ The test set has only 70 rows, so the differences between models are one predict
 According to the Random Forest model, the most important features are being unsatisfied, discount usage, total spend and average basket value.
 
 ![Feature importance](outputs/feature_importance.png)
+
+## Limitations
+
+Accuracy is very high (about 97%) because the classes in this dataset are almost perfectly separable. For example, no unsatisfied customer returned. The data also contains many near-identical customer profiles. Performance on real-world data would likely be lower.
